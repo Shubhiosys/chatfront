@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import axios from 'axios';
-import { Send, Bot, User, FileText, AlertCircle, CheckCircle } from 'lucide-react';
+import { Send,  User,  AlertCircle, CheckCircle } from 'lucide-react';
 import ReactMarkdown from 'react-markdown';
 
 // Add custom CSS for blinking animation
